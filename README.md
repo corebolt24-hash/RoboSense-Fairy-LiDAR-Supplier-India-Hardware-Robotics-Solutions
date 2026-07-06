@@ -1,0 +1,2 @@
+# RoboSense-Fairy-LiDAR-Supplier-India-Hardware-Robotics-Solutions
+Core Bolt provides hardware and robotics solutions, offering RoboSense Fairy LiDAR sensors for robotics, autonomous systems, warehouse automation, drones, We provide integration support, technical guidance, and deployment services to help organizations build reliable 3D perception, mapping, localization, and intelligent navigation solutions.
